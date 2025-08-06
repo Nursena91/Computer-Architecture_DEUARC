@@ -1,0 +1,42 @@
+library verilog;
+use verilog.vl_types.all;
+entity \Ayse-Zeynep-Uras_2023510192_Group4_Lab5_Project_BUS\ is
+    port(
+        ALU_BUS         : out    vl_logic;
+        T0              : out    vl_logic;
+        D8              : out    vl_logic;
+        T4              : out    vl_logic;
+        D10             : out    vl_logic;
+        T3              : out    vl_logic;
+        D9              : out    vl_logic;
+        real_overflow   : out    vl_logic;
+        CLOCK           : in     vl_logic;
+        R0_OUT          : out    vl_logic_vector(3 downto 0);
+        R0_LEN          : out    vl_logic;
+        MEM_CLOCK       : in     vl_logic;
+        AR              : out    vl_logic_vector(3 downto 0);
+        R1_OUT          : out    vl_logic_vector(3 downto 0);
+        R2_OUT          : out    vl_logic_vector(3 downto 0);
+        INPUT_LEN       : in     vl_logic;
+        INPUT           : in     vl_logic_vector(3 downto 0);
+        ALU_OUT         : out    vl_logic_vector(3 downto 0);
+        HLT             : out    vl_logic;
+        instruction     : out    vl_logic_vector(10 downto 0);
+        PC              : out    vl_logic_vector(4 downto 0);
+        T1              : out    vl_logic;
+        D5              : out    vl_logic;
+        IR_LOAD_ENABLE  : out    vl_logic;
+        PC_COUNT_ENABLE : out    vl_logic;
+        Q               : out    vl_logic;
+        SC_CLEAR        : out    vl_logic;
+        AR_LOAD_ENABLE  : out    vl_logic;
+        R1_LOAD_ENABLE  : out    vl_logic;
+        DATA_MEM_READ_ENABLE: out    vl_logic;
+        DATA_MEM_WRITE_ENABLE: out    vl_logic;
+        R2_LOAD_ENABLE  : out    vl_logic;
+        T2              : out    vl_logic;
+        BUS_SEL_CTRL_DEST: out    vl_logic_vector(1 downto 0);
+        BUS_SEL_CTRL_FROM: out    vl_logic_vector(2 downto 0);
+        OUTPUT_REG_OUT  : out    vl_logic_vector(3 downto 0)
+    );
+end \Ayse-Zeynep-Uras_2023510192_Group4_Lab5_Project_BUS\;

@@ -1,0 +1,77 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'CLOCK'
+Slack : -4.772
+TNS   : -138.337
+
+Type  : Slow 1200mV 85C Model Setup 'MEM_CLOCK'
+Slack : -2.090
+TNS   : -45.553
+
+Type  : Slow 1200mV 85C Model Hold 'MEM_CLOCK'
+Slack : 0.275
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'CLOCK'
+Slack : 0.397
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'MEM_CLOCK'
+Slack : -3.000
+TNS   : -68.220
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK'
+Slack : -3.000
+TNS   : -52.000
+
+Type  : Slow 1200mV 0C Model Setup 'CLOCK'
+Slack : -4.168
+TNS   : -119.345
+
+Type  : Slow 1200mV 0C Model Setup 'MEM_CLOCK'
+Slack : -1.793
+TNS   : -38.370
+
+Type  : Slow 1200mV 0C Model Hold 'MEM_CLOCK'
+Slack : 0.273
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'CLOCK'
+Slack : 0.353
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'MEM_CLOCK'
+Slack : -3.000
+TNS   : -68.220
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK'
+Slack : -3.000
+TNS   : -52.000
+
+Type  : Fast 1200mV 0C Model Setup 'CLOCK'
+Slack : -2.380
+TNS   : -60.292
+
+Type  : Fast 1200mV 0C Model Setup 'MEM_CLOCK'
+Slack : -0.820
+TNS   : -9.340
+
+Type  : Fast 1200mV 0C Model Hold 'MEM_CLOCK'
+Slack : 0.122
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'CLOCK'
+Slack : 0.210
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK'
+Slack : -3.000
+TNS   : -55.097
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'MEM_CLOCK'
+Slack : -3.000
+TNS   : -36.615
+
+------------------------------------------------------------

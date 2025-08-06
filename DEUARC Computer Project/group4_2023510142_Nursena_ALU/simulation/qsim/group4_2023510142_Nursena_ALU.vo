@@ -1,0 +1,911 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "03/24/2025 21:30:36"
+
+// 
+// Device: Altera EP3C16F484C6 Package FBGA484
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module group4_2023510142_Nursena_ALU (
+	Overflow,
+	RS,
+	SEL,
+	S2,
+	RD);
+output 	Overflow;
+input 	[3:0] RS;
+input 	[2:0] SEL;
+input 	[3:0] S2;
+output 	[3:0] RD;
+
+// Design Ports Information
+// Overflow	=>  Location: PIN_M7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RD[3]	=>  Location: PIN_P5,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RD[2]	=>  Location: PIN_V1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RD[1]	=>  Location: PIN_AA1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RD[0]	=>  Location: PIN_W2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RS[3]	=>  Location: PIN_W1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// S2[3]	=>  Location: PIN_M8,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// SEL[0]	=>  Location: PIN_AA2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// S2[2]	=>  Location: PIN_P6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RS[2]	=>  Location: PIN_P7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// S2[1]	=>  Location: PIN_V4,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RS[1]	=>  Location: PIN_N8,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// S2[0]	=>  Location: PIN_T3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RS[0]	=>  Location: PIN_N7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// SEL[2]	=>  Location: PIN_Y1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// SEL[1]	=>  Location: PIN_Y2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout ;
+wire \inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout ;
+wire \inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout ;
+wire \Overflow~output_o ;
+wire \RD[3]~output_o ;
+wire \RD[2]~output_o ;
+wire \RD[1]~output_o ;
+wire \RD[0]~output_o ;
+wire \RS[3]~input_o ;
+wire \SEL[2]~input_o ;
+wire \inst18~0_combout ;
+wire \RS[2]~input_o ;
+wire \SEL[0]~input_o ;
+wire \S2[1]~input_o ;
+wire \inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout ;
+wire \S2[0]~input_o ;
+wire \inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~9 ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout ;
+wire \inst17~0_combout ;
+wire \inst22~combout ;
+wire \SEL[1]~input_o ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8_combout ;
+wire \S2[3]~input_o ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[3]~14_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[3]~15_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[3]~16_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[3]~30_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~19_combout ;
+wire \RS[1]~input_o ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~20_combout ;
+wire \S2[2]~input_o ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~31_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~21_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[2]~23_combout ;
+wire \RS[0]~input_o ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[1]~24_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[1]~25_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[1]~32_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[1]~26_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[1]~27_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[0]~34_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[0]~28_combout ;
+wire \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[0]~33_combout ;
+wire \inst7|LPM_MUX_component|auto_generated|result_node[0]~29_combout ;
+
+
+// Location: LCCOMB_X2_Y6_N4
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout  = ((\RS[1]~input_o  $ (\inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout  $ (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 )))) # (GND)
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5  = CARRY((\RS[1]~input_o  & ((\inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout ) # (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 ))) # (!\RS[1]~input_o  & 
+// (\inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout  & !\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 )))
+
+	.dataa(\RS[1]~input_o ),
+	.datab(\inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 ),
+	.combout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout ),
+	.cout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 ));
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4 .lut_mask = 16'h698E;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N28
+cycloneiii_lcell_comb \inst25|LPM_MUX_component|auto_generated|result_node[3]~0 (
+// Equation(s):
+// \inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout  = (!\SEL[0]~input_o  & \S2[3]~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\S2[3]~input_o ),
+	.cin(gnd),
+	.combout(\inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[3]~0 .lut_mask = 16'h0F00;
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[3]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N22
+cycloneiii_lcell_comb \inst25|LPM_MUX_component|auto_generated|result_node[2]~1 (
+// Equation(s):
+// \inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout  = (!\SEL[0]~input_o  & \S2[2]~input_o )
+
+	.dataa(gnd),
+	.datab(\SEL[0]~input_o ),
+	.datac(\S2[2]~input_o ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[2]~1 .lut_mask = 16'h3030;
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[2]~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y8_N23
+cycloneiii_io_obuf \Overflow~output (
+	.i(\inst22~combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\Overflow~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \Overflow~output .bus_hold = "false";
+defparam \Overflow~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y8_N9
+cycloneiii_io_obuf \RD[3]~output (
+	.i(\inst7|LPM_MUX_component|auto_generated|result_node[3]~30_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\RD[3]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \RD[3]~output .bus_hold = "false";
+defparam \RD[3]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y8_N2
+cycloneiii_io_obuf \RD[2]~output (
+	.i(\inst7|LPM_MUX_component|auto_generated|result_node[2]~23_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\RD[2]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \RD[2]~output .bus_hold = "false";
+defparam \RD[2]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y5_N16
+cycloneiii_io_obuf \RD[1]~output (
+	.i(\inst7|LPM_MUX_component|auto_generated|result_node[1]~27_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\RD[1]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \RD[1]~output .bus_hold = "false";
+defparam \RD[1]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y7_N16
+cycloneiii_io_obuf \RD[0]~output (
+	.i(\inst7|LPM_MUX_component|auto_generated|result_node[0]~29_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\RD[0]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \RD[0]~output .bus_hold = "false";
+defparam \RD[0]~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N22
+cycloneiii_io_ibuf \RS[3]~input (
+	.i(RS[3]),
+	.ibar(gnd),
+	.o(\RS[3]~input_o ));
+// synopsys translate_off
+defparam \RS[3]~input .bus_hold = "false";
+defparam \RS[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N8
+cycloneiii_io_ibuf \SEL[2]~input (
+	.i(SEL[2]),
+	.ibar(gnd),
+	.o(\SEL[2]~input_o ));
+// synopsys translate_off
+defparam \SEL[2]~input .bus_hold = "false";
+defparam \SEL[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N8
+cycloneiii_lcell_comb \inst18~0 (
+// Equation(s):
+// \inst18~0_combout  = (!\SEL[1]~input_o  & !\SEL[2]~input_o )
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst18~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst18~0 .lut_mask = 16'h0055;
+defparam \inst18~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y5_N1
+cycloneiii_io_ibuf \RS[2]~input (
+	.i(RS[2]),
+	.ibar(gnd),
+	.o(\RS[2]~input_o ));
+// synopsys translate_off
+defparam \RS[2]~input .bus_hold = "false";
+defparam \RS[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y5_N8
+cycloneiii_io_ibuf \SEL[0]~input (
+	.i(SEL[0]),
+	.ibar(gnd),
+	.o(\SEL[0]~input_o ));
+// synopsys translate_off
+defparam \SEL[0]~input .bus_hold = "false";
+defparam \SEL[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y5_N22
+cycloneiii_io_ibuf \S2[1]~input (
+	.i(S2[1]),
+	.ibar(gnd),
+	.o(\S2[1]~input_o ));
+// synopsys translate_off
+defparam \S2[1]~input .bus_hold = "false";
+defparam \S2[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y5_N0
+cycloneiii_lcell_comb \inst25|LPM_MUX_component|auto_generated|result_node[1]~2 (
+// Equation(s):
+// \inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout  = (!\SEL[0]~input_o  & \S2[1]~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\S2[1]~input_o ),
+	.cin(gnd),
+	.combout(\inst25|LPM_MUX_component|auto_generated|result_node[1]~2_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[1]~2 .lut_mask = 16'h0F00;
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[1]~2 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N15
+cycloneiii_io_ibuf \S2[0]~input (
+	.i(S2[0]),
+	.ibar(gnd),
+	.o(\S2[0]~input_o ));
+// synopsys translate_off
+defparam \S2[0]~input .bus_hold = "false";
+defparam \S2[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N24
+cycloneiii_lcell_comb \inst25|LPM_MUX_component|auto_generated|result_node[0]~3 (
+// Equation(s):
+// \inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  = (!\SEL[0]~input_o  & \S2[0]~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\S2[0]~input_o ),
+	.cin(gnd),
+	.combout(\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[0]~3 .lut_mask = 16'h0F00;
+defparam \inst25|LPM_MUX_component|auto_generated|result_node[0]~3 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N0
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout  = CARRY(\SEL[0]~input_o )
+
+	.dataa(gnd),
+	.datab(\SEL[0]~input_o ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(gnd),
+	.combout(),
+	.cout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout ));
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1 .lut_mask = 16'h00CC;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N2
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2_combout  = (\RS[0]~input_o  & ((\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  & (\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout  & VCC)) # 
+// (!\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  & (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout )))) # (!\RS[0]~input_o  & ((\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  & 
+// (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout )) # (!\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  & ((\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout ) # (GND)))))
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3  = CARRY((\RS[0]~input_o  & (!\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout  & !\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout )) # (!\RS[0]~input_o  & 
+// ((!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout ) # (!\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout ))))
+
+	.dataa(\RS[0]~input_o ),
+	.datab(\inst25|LPM_MUX_component|auto_generated|result_node[0]~3_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[0]~1_cout ),
+	.combout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2_combout ),
+	.cout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~3 ));
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2 .lut_mask = 16'h9617;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N6
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout  = (\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout  & ((\RS[2]~input_o  & (\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5  & VCC)) # (!\RS[2]~input_o  & 
+// (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 )))) # (!\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout  & ((\RS[2]~input_o  & (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 )) # (!\RS[2]~input_o  & 
+// ((\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 ) # (GND)))))
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7  = CARRY((\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout  & (!\RS[2]~input_o  & !\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 )) # 
+// (!\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout  & ((!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 ) # (!\RS[2]~input_o ))))
+
+	.dataa(\inst25|LPM_MUX_component|auto_generated|result_node[2]~1_combout ),
+	.datab(\RS[2]~input_o ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~5 ),
+	.combout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout ),
+	.cout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 ));
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6 .lut_mask = 16'h9617;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N8
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8_combout  = ((\inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout  $ (\RS[3]~input_o  $ (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 )))) # (GND)
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~9  = CARRY((\inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout  & ((\RS[3]~input_o ) # (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 ))) # 
+// (!\inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout  & (\RS[3]~input_o  & !\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 )))
+
+	.dataa(\inst25|LPM_MUX_component|auto_generated|result_node[3]~0_combout ),
+	.datab(\RS[3]~input_o ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~7 ),
+	.combout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8_combout ),
+	.cout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~9 ));
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8 .lut_mask = 16'h698E;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N10
+cycloneiii_lcell_comb \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10 (
+// Equation(s):
+// \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout  = \inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~9 
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.cin(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~9 ),
+	.combout(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10 .lut_mask = 16'hF0F0;
+defparam \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N2
+cycloneiii_lcell_comb \inst17~0 (
+// Equation(s):
+// \inst17~0_combout  = (\SEL[0]~input_o  & \SEL[2]~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst17~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst17~0 .lut_mask = 16'hF000;
+defparam \inst17~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N12
+cycloneiii_lcell_comb inst22(
+// Equation(s):
+// \inst22~combout  = (\RS[3]~input_o  & ((\inst17~0_combout ) # ((\inst18~0_combout  & \inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout )))) # (!\RS[3]~input_o  & (\inst18~0_combout  & 
+// (\inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout )))
+
+	.dataa(\RS[3]~input_o ),
+	.datab(\inst18~0_combout ),
+	.datac(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[5]~10_combout ),
+	.datad(\inst17~0_combout ),
+	.cin(gnd),
+	.combout(\inst22~combout ),
+	.cout());
+// synopsys translate_off
+defparam inst22.lut_mask = 16'hEAC0;
+defparam inst22.sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N1
+cycloneiii_io_ibuf \SEL[1]~input (
+	.i(SEL[1]),
+	.ibar(gnd),
+	.o(\SEL[1]~input_o ));
+// synopsys translate_off
+defparam \SEL[1]~input .bus_hold = "false";
+defparam \SEL[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N1
+cycloneiii_io_ibuf \S2[3]~input (
+	.i(S2[3]),
+	.ibar(gnd),
+	.o(\S2[3]~input_o ));
+// synopsys translate_off
+defparam \S2[3]~input .bus_hold = "false";
+defparam \S2[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N18
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[3]~14 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[3]~14_combout  = (\SEL[0]~input_o  & ((!\RS[3]~input_o ))) # (!\SEL[0]~input_o  & (\S2[3]~input_o  & \RS[3]~input_o ))
+
+	.dataa(gnd),
+	.datab(\S2[3]~input_o ),
+	.datac(\SEL[0]~input_o ),
+	.datad(\RS[3]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[3]~14_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~14 .lut_mask = 16'h0CF0;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~14 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N12
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[3]~15 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[3]~15_combout  = (\SEL[0]~input_o  & (\RS[2]~input_o )) # (!\SEL[0]~input_o  & ((\S2[3]~input_o  $ (\RS[3]~input_o ))))
+
+	.dataa(\RS[2]~input_o ),
+	.datab(\S2[3]~input_o ),
+	.datac(\SEL[0]~input_o ),
+	.datad(\RS[3]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[3]~15_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~15 .lut_mask = 16'hA3AC;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~15 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N14
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[3]~16 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[3]~16_combout  = (\SEL[2]~input_o  & (((!\SEL[1]~input_o  & \inst7|LPM_MUX_component|auto_generated|result_node[3]~15_combout )))) # (!\SEL[2]~input_o  & 
+// (\inst7|LPM_MUX_component|auto_generated|result_node[3]~14_combout  & (\SEL[1]~input_o )))
+
+	.dataa(\SEL[2]~input_o ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[3]~14_combout ),
+	.datac(\SEL[1]~input_o ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[3]~15_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[3]~16_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~16 .lut_mask = 16'h4A40;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~16 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N20
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[3]~30 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[3]~30_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[3]~16_combout ) # ((!\SEL[1]~input_o  & (\inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8_combout  & !\SEL[2]~input_o )))
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[4]~8_combout ),
+	.datac(\inst7|LPM_MUX_component|auto_generated|result_node[3]~16_combout ),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[3]~30_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~30 .lut_mask = 16'hF0F4;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[3]~30 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N14
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~22 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout  = (!\SEL[0]~input_o  & \SEL[2]~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~22 .lut_mask = 16'h0F00;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~22 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N16
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~18 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout  = (\SEL[1]~input_o  & (\SEL[0]~input_o  & !\SEL[2]~input_o ))
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(gnd),
+	.datac(\SEL[0]~input_o ),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~18 .lut_mask = 16'h00A0;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~18 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N18
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~19 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~19_combout  = (\RS[2]~input_o  & (((\inst18~0_combout  & \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout )))) # (!\RS[2]~input_o  & 
+// ((\inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ) # ((\inst18~0_combout  & \inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout ))))
+
+	.dataa(\RS[2]~input_o ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ),
+	.datac(\inst18~0_combout ),
+	.datad(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[3]~6_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~19_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~19 .lut_mask = 16'hF444;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~19 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N8
+cycloneiii_io_ibuf \RS[1]~input (
+	.i(RS[1]),
+	.ibar(gnd),
+	.o(\RS[1]~input_o ));
+// synopsys translate_off
+defparam \RS[1]~input .bus_hold = "false";
+defparam \RS[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N20
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~20 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~20_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[2]~19_combout ) # ((!\SEL[1]~input_o  & (\RS[1]~input_o  & \inst17~0_combout )))
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[2]~19_combout ),
+	.datac(\RS[1]~input_o ),
+	.datad(\inst17~0_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~20_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~20 .lut_mask = 16'hDCCC;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~20 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y4_N8
+cycloneiii_io_ibuf \S2[2]~input (
+	.i(S2[2]),
+	.ibar(gnd),
+	.o(\S2[2]~input_o ));
+// synopsys translate_off
+defparam \S2[2]~input .bus_hold = "false";
+defparam \S2[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N22
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~17 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout  = (\SEL[1]~input_o  & !\SEL[2]~input_o )
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(\SEL[2]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~17 .lut_mask = 16'h00AA;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~17 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N30
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~31 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~31_combout  = (\RS[2]~input_o  & (!\SEL[0]~input_o  & (\S2[2]~input_o  & \inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout )))
+
+	.dataa(\RS[2]~input_o ),
+	.datab(\SEL[0]~input_o ),
+	.datac(\S2[2]~input_o ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~31_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~31 .lut_mask = 16'h2000;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~31 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N16
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~21 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~21_combout  = (\SEL[1]~input_o  & (((\RS[3]~input_o )))) # (!\SEL[1]~input_o  & (\RS[2]~input_o  $ (((\S2[2]~input_o )))))
+
+	.dataa(\RS[2]~input_o ),
+	.datab(\RS[3]~input_o ),
+	.datac(\S2[2]~input_o ),
+	.datad(\SEL[1]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~21_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~21 .lut_mask = 16'hCC5A;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~21 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X2_Y6_N26
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[2]~23 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[2]~23_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[2]~20_combout ) # ((\inst7|LPM_MUX_component|auto_generated|result_node[2]~31_combout ) # 
+// ((\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout  & \inst7|LPM_MUX_component|auto_generated|result_node[2]~21_combout )))
+
+	.dataa(\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[2]~20_combout ),
+	.datac(\inst7|LPM_MUX_component|auto_generated|result_node[2]~31_combout ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[2]~21_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[2]~23_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~23 .lut_mask = 16'hFEFC;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[2]~23 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N22
+cycloneiii_io_ibuf \RS[0]~input (
+	.i(RS[0]),
+	.ibar(gnd),
+	.o(\RS[0]~input_o ));
+// synopsys translate_off
+defparam \RS[0]~input .bus_hold = "false";
+defparam \RS[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N0
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[1]~24 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[1]~24_combout  = (\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout  & ((\inst18~0_combout ) # ((!\RS[1]~input_o  & \inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout 
+// )))) # (!\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout  & (!\RS[1]~input_o  & ((\inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ))))
+
+	.dataa(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[2]~4_combout ),
+	.datab(\RS[1]~input_o ),
+	.datac(\inst18~0_combout ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[2]~18_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[1]~24_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~24 .lut_mask = 16'hB3A0;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~24 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N26
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[1]~25 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[1]~25_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[1]~24_combout ) # ((!\SEL[1]~input_o  & (\inst17~0_combout  & \RS[0]~input_o )))
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(\inst17~0_combout ),
+	.datac(\RS[0]~input_o ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[1]~24_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[1]~25_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~25 .lut_mask = 16'hFF40;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~25 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N4
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[1]~32 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[1]~32_combout  = (\S2[1]~input_o  & (\RS[1]~input_o  & (!\SEL[0]~input_o  & \inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout )))
+
+	.dataa(\S2[1]~input_o ),
+	.datab(\RS[1]~input_o ),
+	.datac(\SEL[0]~input_o ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[1]~32_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~32 .lut_mask = 16'h0800;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~32 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N28
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[1]~26 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[1]~26_combout  = (\SEL[1]~input_o  & (\RS[2]~input_o )) # (!\SEL[1]~input_o  & ((\RS[1]~input_o  $ (\S2[1]~input_o ))))
+
+	.dataa(\RS[2]~input_o ),
+	.datab(\RS[1]~input_o ),
+	.datac(\S2[1]~input_o ),
+	.datad(\SEL[1]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[1]~26_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~26 .lut_mask = 16'hAA3C;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~26 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N30
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[1]~27 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[1]~27_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[1]~25_combout ) # ((\inst7|LPM_MUX_component|auto_generated|result_node[1]~32_combout ) # 
+// ((\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout  & \inst7|LPM_MUX_component|auto_generated|result_node[1]~26_combout )))
+
+	.dataa(\inst7|LPM_MUX_component|auto_generated|result_node[1]~25_combout ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout ),
+	.datac(\inst7|LPM_MUX_component|auto_generated|result_node[1]~32_combout ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[1]~26_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[1]~27_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~27 .lut_mask = 16'hFEFA;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[1]~27 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N6
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[0]~34 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[0]~34_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout  & ((\RS[0]~input_o  & (\S2[0]~input_o  & !\SEL[0]~input_o )) # (!\RS[0]~input_o  & ((\SEL[0]~input_o )))))
+
+	.dataa(\S2[0]~input_o ),
+	.datab(\RS[0]~input_o ),
+	.datac(\SEL[0]~input_o ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[2]~17_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[0]~34_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~34 .lut_mask = 16'h3800;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~34 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N24
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[0]~28 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[0]~28_combout  = (\SEL[1]~input_o  & (((\RS[1]~input_o )))) # (!\SEL[1]~input_o  & (\S2[0]~input_o  $ ((\RS[0]~input_o ))))
+
+	.dataa(\S2[0]~input_o ),
+	.datab(\RS[0]~input_o ),
+	.datac(\RS[1]~input_o ),
+	.datad(\SEL[1]~input_o ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[0]~28_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~28 .lut_mask = 16'hF066;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~28 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X3_Y6_N16
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[0]~33 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[0]~33_combout  = (!\SEL[1]~input_o  & (!\SEL[2]~input_o  & \inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2_combout ))
+
+	.dataa(\SEL[1]~input_o ),
+	.datab(\SEL[2]~input_o ),
+	.datac(gnd),
+	.datad(\inst4|LPM_ADD_SUB_component|auto_generated|result_int[1]~2_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[0]~33_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~33 .lut_mask = 16'h1100;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~33 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y6_N10
+cycloneiii_lcell_comb \inst7|LPM_MUX_component|auto_generated|result_node[0]~29 (
+// Equation(s):
+// \inst7|LPM_MUX_component|auto_generated|result_node[0]~29_combout  = (\inst7|LPM_MUX_component|auto_generated|result_node[0]~34_combout ) # ((\inst7|LPM_MUX_component|auto_generated|result_node[0]~33_combout ) # 
+// ((\inst7|LPM_MUX_component|auto_generated|result_node[0]~28_combout  & \inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout )))
+
+	.dataa(\inst7|LPM_MUX_component|auto_generated|result_node[0]~34_combout ),
+	.datab(\inst7|LPM_MUX_component|auto_generated|result_node[0]~28_combout ),
+	.datac(\inst7|LPM_MUX_component|auto_generated|result_node[2]~22_combout ),
+	.datad(\inst7|LPM_MUX_component|auto_generated|result_node[0]~33_combout ),
+	.cin(gnd),
+	.combout(\inst7|LPM_MUX_component|auto_generated|result_node[0]~29_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~29 .lut_mask = 16'hFFEA;
+defparam \inst7|LPM_MUX_component|auto_generated|result_node[0]~29 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign Overflow = \Overflow~output_o ;
+
+assign RD[3] = \RD[3]~output_o ;
+
+assign RD[2] = \RD[2]~output_o ;
+
+assign RD[1] = \RD[1]~output_o ;
+
+assign RD[0] = \RD[0]~output_o ;
+
+endmodule

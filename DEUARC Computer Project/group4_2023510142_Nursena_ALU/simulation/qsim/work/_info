@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1\Projects\group4_2023510142_Nursena_ALU\simulation\qsim
+vgroup4_2023510142_Nursena_ALU
+Z1 IHb3IR<KJkFfO[AnzL^]E00
+Z2 Vd@ALaV3;XCi>B`fOZjeHB2
+Z3 dC:\altera\13.0sp1\Projects\group4_2023510142_Nursena_ALU\simulation\qsim
+Z4 w1742841036
+Z5 8group4_2023510142_Nursena_ALU.vo
+Z6 Fgroup4_2023510142_Nursena_ALU.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|group4_2023510142_Nursena_ALU.vo|
+Z9 o-work work -O0
+Z10 ngroup4_2023510142_@nursena_@a@l@u
+!i10b 1
+Z11 !s100 E=[SFMF18cjAXB^UlH?MM1
+!s85 0
+Z12 !s108 1742841037.653000
+Z13 !s107 group4_2023510142_Nursena_ALU.vo|
+!s101 -O0
+vgroup4_2023510142_Nursena_ALU_vlg_check_tst
+!i10b 1
+Z14 !s100 URX23nPoS1h3nGh8C^M>n2
+Z15 I0m5bUPK1ULD]gX`AYVoRb0
+Z16 V34<V?GnncjMCJ?XYKdzN52
+R3
+R4
+Z17 8group4_2023510142_Nursena_ALU.vt
+Z18 Fgroup4_2023510142_Nursena_ALU.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z19 !s108 1742841037.699000
+Z20 !s107 group4_2023510142_Nursena_ALU.vt|
+Z21 !s90 -work|work|group4_2023510142_Nursena_ALU.vt|
+!s101 -O0
+R9
+Z22 ngroup4_2023510142_@nursena_@a@l@u_vlg_check_tst
+vgroup4_2023510142_Nursena_ALU_vlg_sample_tst
+!i10b 1
+!s100 Oh0MZna>m_Qed[QjDBki70
+I]1`I;Pnn;i`aWiX[_LX?:2
+Vbm=d=M;OG0?0UlonA8_oT1
+R3
+R4
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+Z23 ngroup4_2023510142_@nursena_@a@l@u_vlg_sample_tst
+vgroup4_2023510142_Nursena_ALU_vlg_vec_tst
+!i10b 1
+!s100 hCOlbf:dRlIDgPQo1b[a13
+Id:^H9R>a1iB05LDL7M:oa3
+Z24 VcF<oSY[mlS6?>RScL97m<1
+R3
+R4
+R17
+R18
+Z25 L0 236
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+Z26 ngroup4_2023510142_@nursena_@a@l@u_vlg_vec_tst
